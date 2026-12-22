@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Der Resilienz-Anker, Verkaufsseite</title>
-<meta name="claude:search" content="Verkaufsseite für das Journal Der Resilienz-Anker, ein 12-Wochen-Journal zum Ausfüllen mit Morgen- und Abendfragen. Oben Bildergalerie und Kaufbox mit Taschenbuch und PDF, dann Buchteile leer und ausgefüllt, eine blätterbare Leseprobe, ein Lebensrad, das sich beim Scrollen zeichnet, und häufige Fragen. Serifenschrift, 3D-Buch.">
+<meta name="claude:search" content="Verkaufsseite für das Journal Der Resilienz-Anker, ein 12-Wochen-Journal zum Ausfüllen mit Morgen- und Abendfragen. Oben Bildergalerie und Einstieg, dann für wen es passt, Buchteile leer und ausgefüllt, eine blätterbare Leseprobe, ein Lebensrad, das sich beim Scrollen zeichnet, Preise für Taschenbuch und PDF und häufige Fragen. Serifenschrift, 3D-Buch.">
 <style>
 @font-face{font-family:Lora;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/lora-latin-400-normal.woff2) format('woff2')}@font-face{font-family:Lora;font-style:italic;font-weight:400;font-display:swap;src:url(fonts/lora-latin-400-italic.woff2) format('woff2')}@font-face{font-family:Lora;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/lora-latin-600-normal.woff2) format('woff2')}@font-face{font-family:Lora;font-style:italic;font-weight:600;font-display:swap;src:url(fonts/lora-latin-600-italic.woff2) format('woff2')}:root{--p:#F6F4EC;--k:#FDFCF8;--t:#2B352E;--g:#5E6B61;--l:#E0E5D8;--ls:#C5CFBA;--r:#3F7A5A;--b:#3F7A5A;--bt:#fff;--dk:#2F4A3B;--dkt:#EEF3EA;--gold:#F2B88C;--sh:0 1px 2px rgba(30,40,30,.05),0 14px 36px rgba(30,40,30,.1)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -16,11 +16,10 @@ h1,h2,h3{font-weight:600;letter-spacing:-.015em;line-height:1.12;margin:0;text-w
 .btn{display:inline-block;background:var(--b);color:var(--bt);text-decoration:none;font-weight:600;padding:15px 28px;border-radius:999px;font-size:17px;border:0;cursor:pointer;font-family:inherit;text-align:center;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(30,40,30,.22)}
 a:focus-visible,.btn:focus-visible,button:focus-visible,summary:focus-visible,#sc:focus-visible{outline:3px solid var(--r);outline-offset:3px;box-shadow:0 0 0 6px var(--k)}
-.btn.o{background:transparent;color:var(--r);border:2px solid var(--r)}
+.btn.o{background:transparent;color:var(--r);border:2px solid var(--r)}.btn:not(.o){border:2px solid var(--b)}
 .rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
 .rv.in{opacity:1;transform:none}
 #bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--r);transform-origin:left;transform:scaleX(0);z-index:50}
-@media (prefers-reduced-motion:reduce){.pin{height:auto}.pin .sticky{position:static;height:auto;padding:70px 0;flex-direction:column;gap:30px}.pin .in{padding:0 24px}.qs{display:grid!important;margin-bottom:24px}.sun{display:none}#stars{display:none}#qe::before{content:"Abends · Dein Sternenhimmel";display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.75;margin:14px 0 4px;text-align:center}*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -34,7 +33,7 @@ nav .ln{display:flex;gap:26px;font-size:15px}nav .ln a{color:var(--t);text-decor
 nav .btn{padding:9px 20px;font-size:15px}
 @media(max-width:820px){nav .ln{display:none}}
 </style>
-<nav><div class="w"><b>Der Resilienz-Anker</b><div class="ln"><a href="#im-buch">Im Buch</a><a href="#drin">Was drin ist</a><a href="#leseprobe">Leseprobe</a><a href="#fragen">Fragen</a></div><a class="btn" href="#kaufen">Kaufen</a></div></nav>
+<nav><div class="w"><b>Der Resilienz-Anker</b><div class="ln"><a href="#im-buch">Im Buch</a><a href="#drin">Was drin ist</a><a href="#leseprobe">Leseprobe</a><a href="#fragen">Fragen</a></div><a class="btn" href="#preise">Kaufen</a></div></nav>
 
 <style>
 .top{padding:44px 0 70px}
@@ -47,7 +46,7 @@ nav .btn{padding:9px 20px;font-size:15px}
 .main::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--gold) 45%,transparent),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%)}
 .book{position:relative;width:min(290px,58vw);aspect-ratio:2/3;transform-style:preserve-3d;transform:rotateY(var(--ry,26deg)) rotateX(var(--rx,6deg)) translateY(var(--ty,0px));transition:transform .15s linear}
 .book img{position:absolute;inset:0;width:100%;height:100%;transform:translateZ(18px);box-shadow:0 40px 60px rgba(40,50,40,.3)}
-.book .sp{position:absolute;top:0;left:0;width:36px;height:100%;background:linear-gradient(90deg,#EDE3CF,#D9CCB4);transform-origin:left center;transform:translateZ(18px) rotateY(90deg);display:flex;align-items:center;justify-content:center}
+.book .sp{position:absolute;top:0;left:0;width:36px;height:100%;background:linear-gradient(90deg,#EDE3CF,#D9CCB4);transform-origin:left center;transform:translateZ(-18px) rotateY(-90deg);display:flex;align-items:center;justify-content:center}
 .book .sp span{writing-mode:vertical-rl;font-size:12px;font-weight:600;letter-spacing:.06em;color:#1C1712;white-space:nowrap}
 .book .bk{position:absolute;inset:0;background:#E4D8C4;transform:translateZ(-18px)}
 #gimg{display:none;position:relative;height:92%;width:auto;max-width:88%;object-fit:contain;box-shadow:0 20px 50px rgba(40,50,40,.22);background:#fff}
@@ -56,6 +55,7 @@ nav .btn{padding:9px 20px;font-size:15px}
 .th button{flex:0 0 auto;width:74px;height:98px;padding:0;border:2px solid var(--l);border-radius:8px;background:#fff;cursor:pointer;overflow:hidden;transition:border-color .2s,transform .2s}
 .th button[aria-current=true]{border-color:var(--r)}.th button:hover{transform:translateY(-2px)}
 .th img{width:100%;height:100%;object-fit:cover;object-position:top}
+@media(max-width:900px){.main{height:min(640px,100vw)}}
 .cap{font-size:14px;color:var(--g);margin:10px 4px 0;min-height:22px}
 .kb h1{font-size:clamp(36px,4.6vw,54px);margin:10px 0 8px}
 .kb .sub{font-size:19px;color:var(--g);margin:0 0 6px}.kb .von{font-size:15px;color:var(--g);margin:0 0 22px}
@@ -71,23 +71,35 @@ nav .btn{padding:9px 20px;font-size:15px}
 .fm.main2{border-color:var(--r);border-width:2px}
 .hint{font-size:13px;color:var(--g);margin:14px 0 0}
 </style>
-<header class="top" id="kaufen"><div class="w">
+<header class="top" id="start"><div class="w">
 <div class="gal">
 <div class="main" id="main"><div id="bookw" style="position:relative"><div class="book" id="book"><div class="bk"></div><div class="sp"><span>Der Resilienz-Anker</span></div><img src="cover.png" alt="Cover: Der Resilienz-Anker von Stefan Wagner"></div></div><img id="gimg" alt=""></div>
 <div class="th" id="th2" role="group" aria-label="Bilder aus dem Buch"></div>
 <p class="cap" id="cap" aria-live="polite">Das Buch</p>
 </div>
 <div class="kb">
-<span class="eb">Journal · 12 Wochen · 214 Seiten</span>
+<span class="eb">Journal zum Schreiben mit der Hand</span>
 <h1>Der Resilienz-Anker</h1>
 <p class="sub">Ein Begleiter für zwölf Wochen Achtsamkeit</p>
+<p class="lead" style="font-size:20px;line-height:1.5;margin:18px 0 22px">Abends ist der Kopf voll, und der Tag ist vorbei, ohne dass du gemerkt hast, was gut war. Hier schreibst du es auf: drei Fragen am Morgen, drei am Abend, jeden Tag dieselben. Ohne App, nur Papier und Stift.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px"><a class="btn" href="#leseprobe">Leseprobe ansehen, 17 Seiten</a> <a class="btn o" href="#preise">Preise</a></div>
 <p class="von">von Stefan Wagner (Autorenname von Sven Heuwagen) · Die Texte sind mit KI erzeugt und von ihm durchgesehen. Von KI erzeugte Bilder enthält das Buch nicht.</p>
-<ul><li>Für zwölf Wochen, undatiert: du fängst an, wann du willst</li><li>Jeden Tag eine Doppelseite, jede Woche vier neue Fragen</li><li>Das Lebensrad zum Start und nach jedem Monat</li><li>Ohne App und ohne Anmeldung, nur Papier und Stift</li></ul>
-<div class="fm main2"><div class="hd"><h3>Taschenbuch</h3><span class="pr">18,90 €</span></div><p>214 Seiten, 15,2 × 22,9 cm, gedruckt und verschickt über Amazon</p><a class="btn" href="https://www.amazon.de/dp/B0HPGKYMTF" target="_blank" rel="noopener">Bei Amazon ansehen</a><small>Preis abgelesen am 17.12.2026</small></div>
-<div class="fm"><div class="hd"><h3>PDF zum Ausdrucken</h3><span class="pr">11,89 €</span></div><p>214 Seiten in A4 als Download, sobald deine Zahlung eingegangen ist. Für den eigenen Gebrauch so oft ausdrucken, wie du willst.</p><a class="btn o" href="https://www.checkout-ds24.com/product/793721/" target="_blank" rel="noopener">PDF bestellen</a><small>Verkauf über Digistore24 · 14 Tage Geld zurück, ohne Angabe von Gründen · Preis abgelesen am 17.12.2026</small></div>
-<p class="hint">Preise inklusive Umsatzsteuer, abgelesen am 17.12.2026. Das PDF verkauft die Digistore24 GmbH in eigenem Namen. Ihre Bedingungen und die Widerrufsbelehrung siehst du im Bestellformular. Das Taschenbuch verkauft Amazon, Versandkosten nach den Bedingungen von Amazon. Keine Partnerlinks. <a href="#leseprobe">Erst die Leseprobe ansehen</a></p>
+<ul><li>Für zwölf Wochen, undatiert: du fängst an, wann du willst</li><li>Jeden Tag eine Doppelseite, jede Woche vier neue Fragen</li><li>Das Lebensrad zum Start und nach jedem Monat</li></ul>
 </div>
 </div></header>
+
+<style>
+.fu{padding:70px 0 60px}
+.fu .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:30px}
+.fu .k{background:var(--k);border:1px solid var(--l);border-radius:18px;box-shadow:var(--sh);padding:30px}
+.fu h2{font-size:clamp(30px,4vw,44px)}.fu h3{font-size:22px;margin-bottom:12px}
+.fu ul{margin:0;padding-left:20px;color:color-mix(in srgb,var(--t) 82%,var(--p))}.fu li{margin:8px 0}.fu p{margin:0;color:color-mix(in srgb,var(--t) 82%,var(--p))}
+</style>
+<section class="fu"><div class="w"><h2 class="rv">Für wen das gemacht ist</h2><div class="g">
+<div class="k rv"><h3>Passt, wenn du …</h3><ul><li>mit der Hand schreiben willst</li><li>feste Fragen lieber magst als ein leeres Blatt</li><li>nach der Arbeit etwas suchst, das ohne App auskommt</li><li>eine feste Struktur für jeden Tag magst</li></ul></div>
+<div class="k rv"><h3>Gut zu wissen</h3><p>Du musst nicht jede Zeile füllen. Ausgelassene Tage gehören dazu, das Buch führt keine Strichliste.</p></div>
+<div class="k rv"><h3>Ehrlich gesagt</h3><p>Dieses Journal verspricht keine Verwandlung. Es gibt dir einen festen Platz zum Hinschreiben, jeden Tag mit denselben Fragen. Es ersetzt keine Therapie. Wenn es dir schlecht geht, ruf die TelefonSeelsorge an: 0800&nbsp;111&nbsp;0&nbsp;111, kostenlos, rund um die Uhr.</p></div>
+</div></div></section>
 
 <style>
 .st{background:var(--k);border-block:1px solid var(--ls)}
@@ -144,8 +156,8 @@ nav .btn{padding:9px 20px;font-size:15px}
 <section class="teile" id="im-buch"><div class="w">
 <h2 class="t rv">So ist das Buch aufgebaut</h2>
 <p class="u rv">Jede Seite ist echt. Schalte um, dann siehst du sie mit Beispieleinträgen.</p>
-<div class="tl rv" data-a="tag-rechts.png" data-b="tag-rechts-ausgefuellt.png" data-la="So steht die Seite im Buch" data-lb="Mit Beispieleinträgen"><div class="im"><img alt="Tagesseite rechts: Fragen für Morgen und Abend"><div class="sw"></div></div><div class="tx"><span class="num">1</span><h3>Jeden Morgen und jeden Abend</h3><p>Rechts stehen sechs Fragen, drei für den Morgen und drei für den Abend. Sie sind jeden Tag dieselben, damit du beim Antworten nicht erst überlegen musst, worüber.</p></div></div>
-<div class="tl rv" data-a="tag-links.png"><div class="im"><img alt="Tagesseite links: Checkliste für Körper, Geist und Seele"></div><div class="tx"><span class="num">2</span><h3>Eine Checkliste für dich selbst</h3><p>Links hakst du unter Körper, Geist und Seele ab, was dir heute gutgetan hat. Am Abend trägst du Energie und Stimmung ein und schreibst auf, was du dir für morgen vornimmst.</p></div></div>
+<div class="tl rv" data-a="tag-rechts.png" data-b="tag-rechts-ausgefuellt.png" data-la="So steht die Seite im Buch" data-lb="Mit Beispieleinträgen"><div class="im"><img alt="Tagesseite rechts: Fragen für Morgen und Abend"><div class="sw"></div></div><div class="tx"><span class="num">1</span><h3>Jeden Morgen und jeden Abend</h3><p>Auf der rechten Buchseite stehen sechs Fragen, drei für den Morgen und drei für den Abend. Sie sind jeden Tag dieselben, damit du beim Antworten nicht erst überlegen musst, worüber.</p></div></div>
+<div class="tl rv" data-a="tag-links.png"><div class="im"><img alt="Tagesseite links: Checkliste für Körper, Geist und Seele"></div><div class="tx"><span class="num">2</span><h3>Eine Checkliste für dich selbst</h3><p>Auf der linken Buchseite hakst du unter Körper, Geist und Seele ab, was dir heute gutgetan hat. Am Abend trägst du Energie und Stimmung ein und schreibst auf, was du dir für morgen vornimmst.</p></div></div>
 <div class="tl rv" data-a="woche.png"><div class="im"><img alt="Wochenbilanz Woche 1: Dankbarkeit"></div><div class="tx"><span class="num">3</span><h3>Jede Woche eine Bilanz</h3><p>Nach sieben Tagen nimmst du dir eine Seite mit vier Fragen vor. In Woche 1 geht es um Dankbarkeit, in den folgenden Wochen kommen neue Fragen.</p></div></div>
 <div class="tl rv" data-a="lebensrad.png" data-b="lebensrad-ausgefuellt.png" data-la="So steht die Seite im Buch" data-lb="Mit Beispielwerten"><div class="im"><img alt="Das Lebensrad mit acht Bereichen"><div class="sw"></div></div><div class="tx"><span class="num">4</span><h3>Jeden Monat das Lebensrad</h3><p>Du bewertest acht Bereiche von 1 bis 10 und verbindest die Punkte. Nach drei Monaten kannst du vier Räder nebeneinanderlegen.</p></div></div>
 <div class="tl rv" data-a="durchbrueche.png" data-b="brief.png" data-la="Zehn Dinge, die ich geschafft habe" data-lb="Ein Brief an mich selbst"><div class="im"><img alt="Seite aus dem Kapitel Deine Ernte"><div class="sw"></div></div><div class="tx"><span class="num">5</span><h3>Am Ende deine Ernte</h3><p>Die letzten Seiten sammeln, was in zwölf Wochen entstanden ist: zehn Dinge, die du geschafft hast, eine Dankbarkeitsliste und ein Brief an dich selbst, zu lesen in einem Jahr.</p></div></div>
@@ -178,7 +190,7 @@ nav .btn{padding:9px 20px;font-size:15px}
 </style>
 <section class="rad"><div class="w">
 <div class="tx rv"><span class="eb">Dein Lebensrad</span><h2>Nach drei Monaten kannst du vergleichen, was du eingetragen hast</h2><p>Am Ende jeder Woche eine Bilanz, nach jedem Monat ein Blick auf acht Lebensbereiche: Karriere, Gesundheit, Freunde und Familie, Partner und Liebe, Spiritualität, Erholung und Spaß, Finanzen, persönliche Entwicklung.</p><p>Du trägst deine Werte von eins bis zehn ein und verbindest die Punkte. So kannst du Monat für Monat vergleichen.</p></div>
-<div class="sv"><svg id="rsv" viewBox="0 0 300 300" role="img" aria-label="Ein Lebensrad mit acht Feldern, deren Fläche sich beim Scrollen aufbaut"><g fill="none" stroke="#F2B88C" stroke-width="1" opacity=".55"><circle cx="150" cy="150" r="38"/><circle cx="150" cy="150" r="66"/><circle cx="150" cy="150" r="93"/><line x1="150" y1="150" x2="150" y2="32"/><line x1="150" y1="150" x2="233.4" y2="66.6"/><line x1="150" y1="150" x2="268" y2="150"/><line x1="150" y1="150" x2="233.4" y2="233.4"/><line x1="150" y1="150" x2="150" y2="268"/><line x1="150" y1="150" x2="66.6" y2="233.4"/><line x1="150" y1="150" x2="32" y2="150"/><line x1="150" y1="150" x2="66.6" y2="66.6"/></g><circle cx="150" cy="150" r="118" fill="none" stroke="#F2B88C" stroke-width="2"/><polygon class="poly" id="poly" points="181.7,73.4 226.7,111.2 200.1,199.6 150,233.4 91.6,208.4 60.9,178.6 63.3,113.7 118.3,73.4" fill="rgba(242,184,140,.3)" stroke="#F2B88C" stroke-width="1.6"/></svg></div>
+<div class="sv"><svg id="rsv" viewBox="0 0 300 300" role="img" aria-label="Ein Lebensrad mit acht Feldern, deren Fläche sich beim Scrollen aufbaut"><g fill="none" stroke="#F2B88C" stroke-width="1" opacity=".55"><circle cx="150" cy="150" r="38"/><circle cx="150" cy="150" r="66"/><circle cx="150" cy="150" r="93"/><line x1="150" y1="150" x2="150" y2="32"/><line x1="150" y1="150" x2="233.4" y2="66.6"/><line x1="150" y1="150" x2="268" y2="150"/><line x1="150" y1="150" x2="233.4" y2="233.4"/><line x1="150" y1="150" x2="150" y2="268"/><line x1="150" y1="150" x2="66.6" y2="233.4"/><line x1="150" y1="150" x2="32" y2="150"/><line x1="150" y1="150" x2="66.6" y2="66.6"/></g><circle cx="150" cy="150" r="118" fill="none" stroke="#F2B88C" stroke-width="2"/><polygon class="poly" id="poly" points="177.1,84.6 237.2,113.9 204.5,172.6 168.1,193.6 136.5,182.7 84.6,177.1 73.7,118.4 127.4,95.5" fill="rgba(242,184,140,.3)" stroke="#F2B88C" stroke-width="1.6"/></svg></div>
 </div></section>
 
 <style>
@@ -198,18 +210,13 @@ nav .btn{padding:9px 20px;font-size:15px}
 <div class="car"><div class="sc" id="sc" tabindex="0" aria-label="Leseprobe, 17 Seiten"></div>
 <div class="ct"><button id="pv" aria-label="Vorherige Seite">‹</button><span id="pc">Probeseite 1 von 17</span><button id="nx" aria-label="Nächste Seite">›</button></div></div></section>
 
-<style>
-.fu{padding:20px 0 100px}
-.fu .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:30px}
-.fu .k{background:var(--k);border:1px solid var(--l);border-radius:18px;box-shadow:var(--sh);padding:30px}
-.fu h2{font-size:clamp(30px,4vw,44px)}.fu h3{font-size:22px;margin-bottom:12px}
-.fu ul{margin:0;padding-left:20px;color:color-mix(in srgb,var(--t) 82%,var(--p))}.fu li{margin:8px 0}.fu p{margin:0;color:color-mix(in srgb,var(--t) 82%,var(--p))}
-</style>
-<section class="fu"><div class="w"><h2 class="rv">Für wen das gemacht ist</h2><div class="g">
-<div class="k rv"><h3>Passt, wenn du …</h3><ul><li>mit der Hand schreiben willst</li><li>feste Fragen lieber magst als ein leeres Blatt</li><li>nach der Arbeit etwas suchst, das ohne App auskommt</li><li>eine feste Struktur für jeden Tag magst</li></ul></div>
-<div class="k rv"><h3>Ehrlich gesagt</h3><p>Dieses Journal verspricht keine Verwandlung. Es gibt dir einen festen Platz zum Hinschreiben, jeden Tag mit denselben Fragen. Es ersetzt keine Therapie. Wenn es dir schlecht geht, ruf die TelefonSeelsorge an: 0800&nbsp;111&nbsp;0&nbsp;111, kostenlos, rund um die Uhr.</p></div>
-<div class="k rv"><h3>Gut zu wissen</h3><p>Du musst nicht jede Zeile füllen. Ausgelassene Tage gehören dazu, das Buch führt keine Strichliste.</p></div>
-</div></div></section>
+<section id="preise" style="padding:60px 0"><span id="kaufen"></span><div class="w" style="max-width:840px"><h2 class="rv" style="font-size:clamp(30px,4vw,44px);margin-bottom:26px">Taschenbuch oder PDF</h2><div class="fm main2"><div class="hd"><h3>Taschenbuch</h3><span class="pr">18,90 €</span></div><p>214 Seiten, 15,2 × 22,9 cm, gedruckt und verschickt über Amazon</p><a class="btn" href="https://www.amazon.de/dp/B0HPGKYMTF" target="_blank" rel="noopener">Bei Amazon ansehen</a><small>Verkauf durch Amazon · zuzüglich möglicher Versandkosten nach den Bedingungen von Amazon</small></div>
+<div class="fm"><div class="hd"><h3>PDF in A4</h3><span class="pr">11,89 €</span></div><p>214 Seiten zum Ausdrucken als Download, sobald deine Zahlung eingegangen ist. Für den eigenen Gebrauch so oft ausdrucken, wie du willst.</p><a class="btn o" href="https://www.checkout-ds24.com/product/793721/" target="_blank" rel="noopener">PDF bestellen</a><small>Verkauf über Digistore24 · 14 Tage Geld zurück, ohne Angabe von Gründen</small></div>
+<p class="hint">Preise inklusive Umsatzsteuer, abgelesen am 22.12.2026. Das PDF verkauft die Digistore24 GmbH in eigenem Namen. Ihre Bedingungen und die Widerrufsbelehrung siehst du im Bestellformular. Das Taschenbuch ist ein eigenes Produkt und wird von Amazon verkauft, nicht über Digistore24. Keine Partnerlinks.</p></div></section>
+
+<section style="padding:0 0 70px"><div class="w" style="max-width:840px"><div class="fm"><div class="hd"><h3>Erst ausprobieren?</h3><span class="pr">0 €</span></div><p>Das Lebensrad aus dem Buch als A4-Vorlage mit Anleitung, kostenlos zusammen mit meiner Mail-Liste. Du bewertest acht Lebensbereiche von 1 bis 10 und siehst deine Werte auf einen Blick.</p><a class="btn o" href="https://0cb31ab3.sibforms.com/serve/MUIFAA7ku2zb5HYWZrUUymr5SbEfiEpnLYBlF6d398wiqDlEmsh9gbi-kKwmD_ZMs9bHyzM0SGUMc1HWFdt1u3Vk9I1hZK4Q8D-s4Nd1kPU97U5ZztnvAD9sKyWEJco8AtMM4llNZezpJ4SK4i2ExAuuRPRFdM2ai-UH_h-R4rVk8hEp_PivtLZ6sofnAltyStGqYdTXTCnsVbrdVg==" target="_blank" rel="noopener">Lebensrad anfordern</a><small>Die Vorlage gibt es nur zusammen mit diesen Mails: zwei Mails mit Übungen, eine mit einem Angebot für das Journal, danach einmal im Monat eine Journalfrage, etwa alle drei Monate mit einem Hinweis auf das Buch. Abmelden geht jederzeit mit einem Klick. Versand über Brevo, mehr dazu in der <a href="/datenschutz.html">Datenschutzerklärung</a>.</small></div></div></section>
+
+
 
 <style>
 .faq{padding:0 0 70px}
@@ -224,12 +231,12 @@ nav .btn{padding:9px 20px;font-size:15px}
 <details><summary>Was muss ich jeden Tag tun?</summary><p>Morgens drei Fragen beantworten, abends drei und zwischendurch die Checkliste für Körper, Geist und Seele ausfüllen. Du musst aber gar nichts. Fühle dich bitte nicht unter Druck gesetzt.</p></details>
 <details><summary>Was, wenn ich einen Tag auslasse?</summary><p>Das gehört dazu. In der Anleitung steht ausdrücklich, dass nicht jede Zeile gefüllt werden muss.</p></details>
 <details><summary>Wie ist das Buch ausgestattet?</summary><p>214 Seiten im Format 6 × 9 Zoll (15,24 × 22,86 cm), Schwarzweiß auf cremefarbenem Papier, mattes Cover. Inhalt: 84 Tagesblätter mit je drei Morgen- und drei Abendfragen, 84 Checklisten für Körper, Geist und Seele samt Energie und Stimmung, 12 Wochenbilanzen mit je einer freien Seite und 3 Monatsbilanzen mit dem Lebensrad. Zum Schluss folgen deine Durchbrüche, eine lange Dankbarkeitsliste und ein Brief an dich selbst.</p></details>
-<details><summary>Ist das Buch datiert?</summary><p>Nein. Oben auf jeder Seite steht ein freies Feld für das Datum. Du kannst an jedem Tag anfangen.</p></details>
+<details><summary>Ist das Buch datiert?</summary><p>Nein. Auf jeder linken Tagesseite steht oben ein freies Feld für das Datum. Du kannst an jedem Tag anfangen.</p></details>
 <details><summary>Taschenbuch oder PDF?</summary><p>Das Taschenbuch kommt gedruckt von Amazon: 214 Seiten im Format 6 × 9 Zoll (15,24 × 22,86 cm), Schwarzweiß auf cremefarbenem Papier, mattes Cover. Das PDF druckst du selbst aus, in A4, ganz oder Woche für Woche. Dazu bekommst du dieselben Seiten als schmale Fassung für Handy und Tablet zum Nachlesen.</p></details>
 <details><summary>Brauche ich eine App oder ein Konto?</summary><p>Nein. Du brauchst das Buch oder den Ausdruck und einen Stift.</p></details>
 <details><summary>Ist das eine Therapie?</summary><p>Nein. Das Journal ist ein Buch zum Schreiben, kein medizinisches oder psychologisches Angebot. Wenn es dir gerade schlecht geht, ruf die TelefonSeelsorge an: 0800&nbsp;111&nbsp;0&nbsp;111 oder 0800&nbsp;111&nbsp;0&nbsp;222, rund um die Uhr, kostenlos und anonym. Bei akuter Gefahr wähle 112.</p></details>
 <details><summary>Kann ich zurückgeben?</summary><p>Beim PDF bekommst du innerhalb von 14 Tagen nach dem Kauf dein Geld zurück, ohne einen Grund zu nennen. Den Antrag stellst du auf deiner Bestellseite bei Digistore24 („Rückerstattung beantragen“), oder du schreibst mir an heuwagen.buecher@gmail.com. Deine gesetzlichen Rechte bleiben davon unberührt. Für das Taschenbuch gelten die Regeln von Amazon.</p></details>
-<details><summary>Wie oft kann ich das PDF herunterladen?</summary><p>Fünfmal je Datei, innerhalb von 90 Tagen nach dem Kauf. Speicher dir die Dateien am besten gleich nach dem Kauf.</p></details>
+<details><summary>Wie oft kann ich das PDF herunterladen?</summary><p>Fünfmal je Datei, innerhalb von 3 Monaten nach der Zahlung. Speicher dir die Dateien am besten gleich nach dem Kauf.</p></details>
 <details><summary>Wer steckt dahinter?</summary><p>Stefan Wagner ist der Autorenname von Sven Heuwagen. Die Texte sind mit KI erzeugt und von ihm durchgesehen. Von KI erzeugte Bilder enthält das Buch nicht.</p></details>
 </div></section>
 
@@ -240,10 +247,13 @@ nav .btn{padding:9px 20px;font-size:15px}
 footer{padding:36px 0 100px;font-size:13px;color:var(--g);border-top:1px solid var(--ls)}
 footer a{color:var(--g);margin-right:18px}
 </style>
-<section class="fin"><div class="w rv"><h2>Dein fester Platz zum Hinschreiben</h2><div class="row"><a class="btn" href="https://www.amazon.de/dp/B0HPGKYMTF" target="_blank" rel="noopener">Taschenbuch bei Amazon</a><a class="btn o" href="https://www.checkout-ds24.com/product/793721/" target="_blank" rel="noopener">PDF bestellen</a></div></div></section>
+<section class="fin"><div class="w rv"><h2>Dein fester Platz zum Hinschreiben</h2><div class="row"><a class="btn" href="https://www.amazon.de/dp/B0HPGKYMTF" target="_blank" rel="noopener">Taschenbuch bei Amazon</a><a class="btn o" href="https://www.checkout-ds24.com/product/793721/" target="_blank" rel="noopener">PDF über Digistore24</a></div></div></section>
 <footer><div class="w"><p style="margin:0"><a href="/impressum/" target="_blank" rel="noopener">Impressum</a><a href="/datenschutz.html" target="_blank" rel="noopener">Datenschutz</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSfpXgoo8pYb_Wp4V-iz0GUA_SLBgADqZHIelgZEPTXfGOa23g/viewform" target="_blank" rel="noopener">Kontakt</a></p><p style="margin:8px 0 0">Texte dieser Seite mit KI erstellt.</p></div></footer>
 
 
+<style>
+@media (prefers-reduced-motion:reduce){.pin{height:auto}.pin .sticky{position:static;height:auto;padding:70px 0;flex-direction:column;gap:30px}.pin .in{padding:0 24px}.qs{display:grid!important;margin-bottom:24px}.sun{display:none}#stars{display:none}#qe::before{content:"Abends · Dein Sternenhimmel";display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.75;margin:14px 0 4px;text-align:center}*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
 <script>
 (function(){
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -266,7 +276,7 @@ if(!rm){var st=t.querySelector('.im');st.addEventListener('mousemove',function(e
 /* Leseprobe */
 var sc=$('sc');for(var i=1;i<=17;i++){var f=document.createElement('figure'),m=document.createElement('img');m.src='lp/s-'+(i<10?'0':'')+i+'.jpg';m.alt='Leseprobe, Seite '+i;m.loading='lazy';var c=document.createElement('figcaption');c.textContent=i;f.appendChild(m);f.appendChild(c);sc.appendChild(f)}
 function cur(){var w=sc.querySelector('figure').offsetWidth+22;return Math.min(17,Math.max(1,Math.round(sc.scrollLeft/w)+1))}
-function upd(){var end=sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-24,c=end?17:cur();$('pc').textContent='Probeseite '+c+' von 17';$('pv').disabled=sc.scrollLeft<3;$('nx').disabled=end}
+function upd(){var end=sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-24,c=end?17:cur();$('pc').textContent='Probeseite '+c+' von 17';$('pv').disabled=c===1;$('nx').disabled=end}
 sc.addEventListener('scroll',upd,{passive:true});upd();
 function go(d){var w=sc.querySelector('figure').offsetWidth+22;sc.scrollBy({left:d*w,behavior:rm?'auto':'smooth'})}
 $('pv').onclick=function(){go(-1)};$('nx').onclick=function(){go(1)};
