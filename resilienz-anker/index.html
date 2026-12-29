@@ -87,20 +87,21 @@ nav .btn{padding:9px 20px;font-size:15px}
 </style>
 <header class="top" id="start"><div class="w">
 <div class="kb">
-<span class="eb">Journal zum Schreiben mit der Hand</span>
-<h1>Der Resilienz-Anker</h1>
+<span class="eb">12 Wochen Achtsamkeit · Undatiertes Journal</span>
+<h1><span class="product-title">Der Resilienz-Anker</span><span class="hero-display">Weniger Lärm.<br>Mehr Raum für dich.</span></h1>
 <p class="sub">Ein Begleiter für zwölf Wochen Achtsamkeit</p>
-<div class="hero-mobile-art"><div class="hero-cover"><img src="cover.png" alt="Buchcover Der Resilienz-Anker" width="132" height="198"></div></div>
-<p class="lead" style="font-size:20px;line-height:1.5;margin:18px 0 22px">Wenn abends der Kopf voll ist: drei feste Fragen morgens, drei abends. Nur Papier und Stift.</p>
-<div class="hero-actions" style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px"><a class="btn" href="#leseprobe">Leseprobe ansehen, 17 Seiten</a> <a class="btn o" href="#preise">Preise</a></div>
-<div class="hero-free"><a href="https://0cb31ab3.sibforms.com/serve/MUIFAA7ku2zb5HYWZrUUymr5SbEfiEpnLYBlF6d398wiqDlEmsh9gbi-kKwmD_ZMs9bHyzM0SGUMc1HWFdt1u3Vk9I1hZK4Q8D-s4Nd1kPU97U5ZztnvAD9sKyWEJco8AtMM4llNZezpJ4SK4i2ExAuuRPRFdM2ai-UH_h-R4rVk8hEp_PivtLZ6sofnAltyStGqYdTXTCnsVbrdVg==">Kostenlose Lebensrad-Vorlage</a><small>Mit E-Mail-Serie: Übungen und Buchhinweise.<br>Jederzeit abmelden.</small></div>
-<p class="von">von Stefan Wagner (Autorenname von Sven Heuwagen) · Die Texte sind mit KI erzeugt und von ihm durchgesehen. Von KI erzeugte Bilder enthält das Buch nicht.</p>
-<ul><li>Für zwölf Wochen, undatiert: du fängst an, wann du willst</li><li>Jeden Tag eine Doppelseite, jede Woche vier neue Fragen</li><li>Das Lebensrad zum Start und nach jedem Monat</li></ul>
+<p class="lead">Wenn abends der Kopf voll ist: drei feste Fragen morgens, drei abends. Nur Papier und Stift.</p>
+<div class="hero-actions"><a class="btn" href="#preise">Journal auswählen&nbsp; →</a><a class="btn o" href="#leseprobe">17 Seiten Leseprobe</a></div>
+<p class="hero-price">A4-PDF 11,89 € <span>·</span> Taschenbuch 18,90 €</p>
 </div>
 <div class="gal">
-<div class="main" id="main"><div id="bookw" style="position:relative"><div class="book" id="book"><div class="bk"></div><div class="sp"><span>Der Resilienz-Anker</span></div><img src="cover.png" alt="Cover: Der Resilienz-Anker von Stefan Wagner"></div></div><img id="gimg" alt=""></div>
+<div class="main" id="main"><div id="bookw"><div class="book" id="book"><figure class="paper paper-cover mockup-v4"><img src="paperback-editorial-v4.png" alt="Originalcover im maßgerecht gerenderten Taschenbuch mit cremefarbenem Papierblock" width="1659" height="1510"></figure><figure class="paper paper-sheet"><img src="tag-rechts.png" alt="Originale Tagesseite mit sechs Fragen für Morgen und Abend" width="1320" height="1980"></figure></div></div><img id="gimg" alt=""></div>
 <div class="th" id="th2" role="group" aria-label="Bilder aus dem Buch"></div>
-<p class="cap" id="cap" aria-live="polite">Das Buch</p>
+<p class="cap" id="cap" aria-live="polite">Originalcover und Originalseite · Gestaltete Produktansicht</p>
+</div>
+<div class="hero-details">
+<ul><li>Für zwölf Wochen, undatiert: du fängst an, wann du willst</li><li>Jeden Tag eine Doppelseite, jede Woche vier neue Fragen</li><li>Das Lebensrad zum Start und nach jedem Monat</li></ul>
+<div class="hero-foot"><div class="hero-free"><a href="https://0cb31ab3.sibforms.com/serve/MUIFAA7ku2zb5HYWZrUUymr5SbEfiEpnLYBlF6d398wiqDlEmsh9gbi-kKwmD_ZMs9bHyzM0SGUMc1HWFdt1u3Vk9I1hZK4Q8D-s4Nd1kPU97U5ZztnvAD9sKyWEJco8AtMM4llNZezpJ4SK4i2ExAuuRPRFdM2ai-UH_h-R4rVk8hEp_PivtLZ6sofnAltyStGqYdTXTCnsVbrdVg==">Kostenlose Lebensrad-Vorlage</a><small>Mit E-Mail-Serie: Übungen und Buchhinweise.<br>Jederzeit abmelden.</small></div><p class="von">von Stefan Wagner (Autorenname von Sven Heuwagen) · Die Texte sind mit KI erzeugt und von ihm durchgesehen. Von KI erzeugte Bilder enthält das Buch nicht.</p></div>
 </div>
 </div></header>
 
@@ -279,7 +280,7 @@ function clamp(x){return Math.max(0,Math.min(1,x))}
 var G=[['tag-rechts.png','Tag 1, rechte Seite: drei Fragen am Morgen, drei am Abend'],['tag-rechts-ausgefuellt.png','Dieselbe Seite mit Beispieleinträgen'],['tag-links.png','Tag 1, linke Seite: die Checkliste für Körper, Geist und Seele'],['woche.png','Woche 1: Dankbarkeit'],['lebensrad-ausgefuellt.png','Das Lebensrad mit Beispielwerten'],['durchbrueche.png','Am Ende: zehn Dinge, die ich geschafft habe']];
 var main=$('main'),gimg=$('gimg'),cap=$('cap'),th=$('th2');
 function mk(src,label,fn){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',label);var i=document.createElement('img');i.src=src;i.alt='';i.loading='lazy';b.appendChild(i);b.addEventListener('click',function(){th.querySelectorAll('button').forEach(function(x){x.removeAttribute('aria-current')});b.setAttribute('aria-current','true');fn()});th.appendChild(b);return b}
-var first=mk('cover.png','Das Buch in 3D',function(){main.classList.remove('img');cap.textContent='Das Buch'});first.setAttribute('aria-current','true');
+var first=mk('cover.png','Originalcover und Originalseite',function(){main.classList.remove('img');cap.textContent='Originalcover und Originalseite · Gestaltete Produktansicht'});first.setAttribute('aria-current','true');
 G.forEach(function(g){mk(g[0],g[1],function(){gimg.src=g[0];gimg.alt=g[1];main.classList.add('img');cap.textContent=g[1]})});
 /* Buchteile */
 document.querySelectorAll('.tl').forEach(function(t){
@@ -301,7 +302,7 @@ sc.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefa
 var book=$('book'),bar=$('bar'),stk=$('stk'),pin=$('tag'),poly=$('poly'),rsv=$('rsv'),stars=$('stars');
 for(var s=0;s<40;s++){var d=document.createElement('i');d.className='star';d.style.left=(Math.random()*100)+'%';d.style.top=(Math.random()*70)+'%';stars.appendChild(d)}
 function mix(a,b,t){return a.map(function(v,i){return Math.round(v+(b[i]-v)*t)})}function rgb(c){return 'rgb('+c.join()+')'}
-var M1=[251,227,189],M2=[246,244,236],E1=[22,28,38],E2=[40,52,48];
+var M1=[241,210,165],M2=[244,239,228],E1=[19,35,25],E2=[38,54,42];
 function onScroll(){
 var h=document.documentElement,y=window.scrollY,max=h.scrollHeight-innerHeight;
 bar.style.transform='scaleX('+(max>0?y/max:0)+')';
@@ -326,5 +327,13 @@ function f(ts){if(!s0)s0=ts;var k=clamp((ts-s0)/1200);en.target.textContent=Math
 document.querySelectorAll('[data-n]').forEach(function(el){co.observe(el)});
 })();
 </script>
+<link rel="stylesheet" href="editorial-v2.css">
+<style>
+/* Nur der private Hero: echtes Paperback, Originaldruckgrafik perspektivisch projiziert. */
+.book .mockup-v4{left:1%;top:34%;width:63%;transform:rotate(-21deg);border:0;background:none;box-shadow:none;filter:drop-shadow(2px 6px 6px #2813078a) drop-shadow(0 1px 1px #191006a0)}
+.book .mockup-v4 img{filter:none}
+.book .mockup-v4::after{display:none}
+@media(max-width:640px){.book .mockup-v4{left:0%;top:22%;width:63%;transform:rotate(-21deg);filter:drop-shadow(1px 4px 4px #28130785) drop-shadow(0 1px 1px #19100690)}}
+</style>
 </body>
 </html>
