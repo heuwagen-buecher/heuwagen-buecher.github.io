@@ -267,7 +267,7 @@ footer{padding:36px 0 100px;font-size:13px;color:var(--g);border-top:1px solid v
 footer a{color:var(--g);margin-right:18px}
 </style>
 <section class="fin"><div class="w rv"><h2>Dein fester Platz zum Hinschreiben</h2><div class="row"><a class="btn" href="https://www.amazon.de/dp/B0HPGKYMTF" target="_blank" rel="noopener">Taschenbuch bei Amazon</a><a class="btn o" href="https://www.checkout-ds24.com/product/793721/" target="_blank" rel="noopener">PDF über Digistore24</a></div></div></section>
-<footer><div class="w"><p style="margin:0"><a href="/impressum/" target="_blank" rel="noopener">Impressum</a><a href="/datenschutz.html" target="_blank" rel="noopener">Datenschutz</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSfpXgoo8pYb_Wp4V-iz0GUA_SLBgADqZHIelgZEPTXfGOa23g/viewform" target="_blank" rel="noopener">Kontakt</a></p><p style="margin:8px 0 0">Texte dieser Seite mit KI erstellt.</p></div></footer>
+<footer><div class="w"><div class="ra-social" role="group" aria-label="Social Media"><a href="https://www.tiktok.com/@heuwagen.buecher" rel="noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3v13a5 5 0 1 1-5-5h1m4-8c1 4 3 6 7 6"/></svg><span>Der Resilienz-Anker auf TikTok</span></a></div><p style="margin:0"><a href="/impressum/" target="_blank" rel="noopener">Impressum</a><a href="/datenschutz.html" target="_blank" rel="noopener">Datenschutz</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSfpXgoo8pYb_Wp4V-iz0GUA_SLBgADqZHIelgZEPTXfGOa23g/viewform" target="_blank" rel="noopener">Kontakt</a></p><p style="margin:8px 0 0">Texte dieser Seite mit KI erstellt.</p></div></footer>
 
 
 <style>
@@ -336,6 +336,12 @@ document.querySelectorAll('[data-n]').forEach(function(el){co.observe(el)});
 .book .mockup-v4 img{filter:none}
 .book .mockup-v4::after{display:none}
 @media(max-width:640px){.book .mockup-v4{left:0%;top:22%;width:63%;transform:rotate(-21deg);filter:drop-shadow(1px 4px 4px #28130785) drop-shadow(0 1px 1px #19100690)}}
+
+/* Social link, scoped exclusively to the footer. */
+footer .ra-social{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 16px;padding:0}
+footer .ra-social a{display:inline-flex;align-items:center;gap:10px;box-sizing:border-box;min-height:44px;min-width:44px;max-width:100%;margin:0;padding:8px 12px;border:1px solid #87988d;border-radius:8px;color:#efe3c9;text-decoration:none;font-size:15px;line-height:1.4;font-weight:600;text-align:left}
+footer .ra-social a:hover{text-decoration:underline}
+footer .ra-social svg{width:24px;height:24px;flex-shrink:0}
 </style>
 <link rel="stylesheet" href="brand-v6.css">
 </body>
